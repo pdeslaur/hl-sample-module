@@ -2,12 +2,13 @@ module github.com/pdeslaur/hl-sample-module
 
 go 1.27.5
 
-require github.com/pdeslaur/hl v0.3.0
+require github.com/pdeslaur/hl v0.4.0
 
 require (
 	cuelabs.dev/go/oci/ociregistry v0.0.0-20260601085548-328ff8e2c943 // indirect
 	cuelang.org/go v0.17.1 // indirect
 	github.com/1password/onepassword-sdk-go v0.4.1 // indirect
+	github.com/Microsoft/go-winio v0.6.4 // indirect
 	github.com/chainguard-dev/clog v1.8.1 // indirect
 	github.com/cockroachdb/apd/v3 v3.2.3 // indirect
 	github.com/dylibso/observe-sdk/go v0.0.0-20240828172851-9145d8ad07e1 // indirect
