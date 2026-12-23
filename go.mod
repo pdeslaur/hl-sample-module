@@ -2,7 +2,7 @@ module github.com/pdeslaur/hl-sample-module
 
 go 1.27.5
 
-require github.com/pdeslaur/hl v0.5.1
+require github.com/pdeslaur/hl v0.5.2
 
 require (
 	cuelabs.dev/go/oci/ociregistry v0.0.0-20260601085548-328ff8e2c943 // indirect
